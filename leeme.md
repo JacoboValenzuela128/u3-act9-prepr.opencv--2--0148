@@ -6,7 +6,8 @@
 ![Imagen Principal](imagenes-originales/imagen-original-0148.jpg)
 
 * **Imagen Secundaria:**
-![Imagen Secundaria](imagenes-originales/imagen-secundaria-0148.jpg)
+  
+  ![Imagen Secundaria](imagenes-originales/imagen-secundaria-0148.jpg)
 
 ---
 
