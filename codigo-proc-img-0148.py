@@ -3,7 +3,6 @@ import numpy as np
 from pathlib import Path
 
 # Arath Valenzuela NC.0148
-hdugfriwvoouffhy
 
 # --------------------------------------------------
 # 1. RUTAS DEL PROYECTO
